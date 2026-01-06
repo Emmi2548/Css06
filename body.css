@@ -1,0 +1,27 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f7fa;
+  font-family: Arial, sans-serif;
+}
+
+.styled-btn {
+  background-color: #007bff;   /* ฟ้าอ่อน */
+  color: #ffffff;              /* ตัวอักษรขาว */
+  padding: 10px 20px;          /* ระยะห่างในปุ่ม */
+  border: none;                /* ลบขอบปุ่ม */
+  border-radius: 20px;         /* มุมโค้ง (ทรงแคปซูล) */
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;             /* เมาส์เป็น pointer */
+  box-shadow: 0 6px 12px rgba(0, 123, 255, 0.3);
+  transition: background-color 0.3s ease;
+}
+
+/* เมื่อเอาเมาส์ชี้ */
+.styled-btn:hover {
+  background-color: #0056b3;   /* ฟ้าเข้ม */
+}
+
